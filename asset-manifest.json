@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/opentdb-visualizer/static/css/main.df9efd9c.css",
+    "main.js": "/opentdb-visualizer/static/js/main.c3cd2091.js",
+    "index.html": "/opentdb-visualizer/index.html",
+    "main.df9efd9c.css.map": "/opentdb-visualizer/static/css/main.df9efd9c.css.map",
+    "main.c3cd2091.js.map": "/opentdb-visualizer/static/js/main.c3cd2091.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df9efd9c.css",
+    "static/js/main.c3cd2091.js"
+  ]
+}
